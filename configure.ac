@@ -46,4 +46,17 @@ PKG_CHECK_MODULES(
 )
 FUSE_LIB_PATH=`$PKG_CONFIG --libs-only-L fuse | sed -e 's,/[/]*,/,g' -e 's,[ ]*$,,'`
 
+
+AC_ARG_ENABLE([dotnet],
+    [AS_HELP_STRING([--disable-dotnet],
+        [Build the native C plugin instead of the managed .NET host])],
+    [case "$enableval" in
+        yes|no) ;;
+        *) AC_MSG_ERROR([--enable-dotnet expects yes or no]) ;;
+    esac],
+    [enable_dotnet=yes])
+
+AM_CONDITIONAL([ENABLE_DOTNET], [test "x$enable_dotnet" = "xyes"])
+AC_MSG_NOTICE([Managed .NET hosting: $enable_dotnet])
+
 AC_OUTPUT

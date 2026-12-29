@@ -1,0 +1,26 @@
+image	copy	bytes	algorithm	expected	actual	status	provenance	source	read_mode
+VMware ESXi 8.0 build 20513097	1	649199616	sha256	78b8ee5613019f8d92da2b74fae674707679379803cb7b01b526747a849138c1	78b8ee5613019f8d92da2b74fae674707679379803cb7b01b526747a849138c1	MATCH	third_party	https://sysin.org/blog/vmware-vsphere-8/	fresh
+Proxmox VE 9.1-1	1	1831886848	sha256	6d8f5afc78c0c66812d7272cde7c8b98be7eb54401ceb045400db05eb5ae6d22	6d8f5afc78c0c66812d7272cde7c8b98be7eb54401ceb045400db05eb5ae6d22	MATCH	publisher	https://download.proxmox.com/iso/	fresh
+Windows 10 22H2 19045.2006 EN-US x64	1	6115186688	sha256	f41ba37aa02dcb552dc61cef5c644e55b5d35a8ebdfac346e70f80321343b506	f41ba37aa02dcb552dc61cef5c644e55b5d35a8ebdfac346e70f80321343b506	MATCH	third_party	https://files.rg-adguard.net/file/cbafa23b-cef5-6401-d0e2-da1533785c71	fresh
+Windows 11 22H2 22621.525 EN-US x64	1	5557432320	sha256	0df2f173d84d00743dc08ed824fbd174d972929bd84b87fe384ed950f5bdab22	0df2f173d84d00743dc08ed824fbd174d972929bd84b87fe384ed950f5bdab22	MATCH	third_party	https://files.rg-adguard.net/file/6d0d06f3-4956-ede9-de15-29ad53e63539	fresh
+Windows Server 2019 17763.3650 Evaluation EN-US	1	5652088832	sha256	6dae072e7f78f4ccab74a45341de0d6e2d45c39be25f1f5920a2ab4f51d7bcbb	6dae072e7f78f4ccab74a45341de0d6e2d45c39be25f1f5920a2ab4f51d7bcbb	MATCH	third_party	https://files.rg-adguard.net/file/ebd54975-eec8-72af-2311-f75278bf6bf9	fresh
+Windows Server 2022 20348.587 Evaluation EN-US	1	5044094976	sha256	3e4fa6d8507b554856fc9ca6079cc402df11a8b79344871669f0251535255325	3e4fa6d8507b554856fc9ca6079cc402df11a8b79344871669f0251535255325	MATCH	third_party	https://files.rg-adguard.net/file/69d4b7f3-4377-dc1d-1435-4d427be11825	fresh
+Unidentified ISO	1	N/A	N/A	N/A	N/A	NO_REFERENCE	N/A	N/A	N/A
+Unidentified ISO	2	N/A	N/A	N/A	N/A	NO_REFERENCE	N/A	N/A	N/A
+Hiren's BootCD PE x64 1.0.2	1	3099203584	sha256	8281107683e81be362afd213026d05b2219bc6a7ca9af4d2856663f3ffc17bfd	8281107683e81be362afd213026d05b2219bc6a7ca9af4d2856663f3ffc17bfd	MATCH	third_party	https://github.com/readloud/HBCD-PE-x64-v1.0.2	fresh
+Unidentified ISO	3	N/A	N/A	N/A	N/A	NO_REFERENCE	N/A	N/A	N/A
+Unidentified ISO	4	N/A	N/A	N/A	N/A	NO_REFERENCE	N/A	N/A	N/A
+Unidentified ISO	5	N/A	N/A	N/A	N/A	NO_REFERENCE	N/A	N/A	N/A
+Parted Magic 2022-03-28	1	2113929216	sha256	c766c0875b70ae81cd1083eff8581d519cb6a24a81cb43672b5638ba37f61fa5	c766c0875b70ae81cd1083eff8581d519cb6a24a81cb43672b5638ba37f61fa5	MATCH	third_party	https://forums.mydigitallife.net/threads/discussion-parted-magic.28370/page-13	fresh
+Unidentified ISO	6	N/A	N/A	N/A	N/A	NO_REFERENCE	N/A	N/A	N/A
+Fedora 43 Xfce 1.6 x86_64	1	2816727040	sha256	81dff1b667055b81707dd419f418422213464c094499673cfefd54a8aa6561e1	81dff1b667055b81707dd419f418422213464c094499673cfefd54a8aa6561e1	MATCH	third_party	https://discussion.fedoraproject.org/t/fedora-43-install-to-disk-fails/170413/22	fresh
+Fedora 36 Xfce 1.5 x86_64	1	1694498816	sha256	8c175c901393788a4a46ffeeb29b7f1eebde66d8c3226bd83675c2e7212a891d	8c175c901393788a4a46ffeeb29b7f1eebde66d8c3226bd83675c2e7212a891d	MATCH	third_party	https://www.distroscope.com/en/distro/fedora/36/	fresh
+Xubuntu 22.04.2 desktop amd64	1	3078205440	sha256	c7072859113399bef0e680a08c987c360f41642d8089ebb8928689066a9c9759	c7072859113399bef0e680a08c987c360f41642d8089ebb8928689066a9c9759	MATCH	third_party	https://www.bleepingcomputer.com/forums/t/785322/how-to-test-drive-linux/	fresh
+Android-x86 8.1-r6 kernel 4.9 x86_64	1	883949568	sha1	313124ea2f8647b09321e20b56e0d5cb9417e0de	313124ea2f8647b09321e20b56e0d5cb9417e0de	MATCH	publisher	https://www.android-x86.org/releases/releasenote-8-1-r6.html	fresh
+OmniOS r151044	1	300527616	sha256	98ac780d04949f29f732cee64a5e4076eda458c1f71d7a6ed89b8304f446df7d	98ac780d04949f29f732cee64a5e4076eda458c1f71d7a6ed89b8304f446df7d	MATCH	publisher	https://downloads.omnios.org/media/r151044/omnios-r151044.iso.sha256	fresh
+Fedora 43 Xfce 1.6 x86_64	2	2816727040	sha256	81dff1b667055b81707dd419f418422213464c094499673cfefd54a8aa6561e1	81dff1b667055b81707dd419f418422213464c094499673cfefd54a8aa6561e1	MATCH	third_party	https://discussion.fedoraproject.org/t/fedora-43-install-to-disk-fails/170413/22	fresh
+Windows 11 25H2 26200.6584 EN-US x64	1	7736125440	sha256	d141f6030fed50f75e2b03e1eb2e53646c4b21e5386047cb860af5223f102a32	d141f6030fed50f75e2b03e1eb2e53646c4b21e5386047cb860af5223f102a32	MATCH	third_party	https://files.rg-adguard.net/file/8d625f81-4e0a-a542-a5ac-177e3fc4548e	fresh
+Unidentified ISO	7	N/A	N/A	N/A	N/A	NO_REFERENCE	N/A	N/A	N/A
+Windows Vista SP2 EN-US x64	1	3861460992	sha256	edf9f947c5791469fd7d2d40a5dcce663efa754f91847aa1d28ed7f585675b78	edf9f947c5791469fd7d2d40a5dcce663efa754f91847aa1d28ed7f585675b78	MATCH	third_party	https://files.rg-adguard.net/file/ab64a30c-0d8b-8428-c045-ae8d0181be37	fresh
+Proxmox VE 9.1-1	2	1831886848	sha256	6d8f5afc78c0c66812d7272cde7c8b98be7eb54401ceb045400db05eb5ae6d22	6d8f5afc78c0c66812d7272cde7c8b98be7eb54401ceb045400db05eb5ae6d22	MATCH	publisher	https://download.proxmox.com/iso/	fresh
+Unidentified ISO	8	N/A	N/A	N/A	N/A	NO_REFERENCE	N/A	N/A	N/A

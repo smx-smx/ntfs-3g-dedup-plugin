@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<field-validation date="2026-12-29" complete="true" updated="2026-12-29T04:41:36+01:00">
+  <baseline files="112" bytes="114352419254" gib="106.498990" />
+  <remaining files="14" bytes="13890856" gib="0.012937" />
+  <migrated-size-confirmed files="98" bytes="114338528398" gib="106.486053" />
+  <baseline-errors evidence="previous conversation log analysis (not reprocessed locally)" unique_read_error_files="112" unique_verification_failed="112" enodata_files="87" eio_files="25" read_error_events="238" />
+  <migration file_percent="87.500000" byte_percent="99.987853" />
+  <iso-validation total="25" total_bytes="74826326016" processed="25" matches="17" matched_bytes="55083130880" publisher_matches="4" publisher_matched_bytes="4848250880" mismatch="0" missing="0" read-error="0" size-mismatch="0" no-reference="8" />
+</field-validation>
